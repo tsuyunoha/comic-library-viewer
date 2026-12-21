@@ -1,25 +1,34 @@
 # Comic Library Viewer
 
-## Requirements
+[繁體中文](README.md) | [English](README.en.md)
+
+## 功能展示
+
+### Demo - 漫畫庫瀏覽
+
+![漫畫庫瀏覽](docs/demo.gif)
+
+## 系統需求
 
 - Windows 10 / 11 (x64)
 
-## Download
+## 下載
 
-[Download Comic Library Viewer](https://github.com/tsuyunoha/comic_library_viewer/releases/download/v1.0.0/ComicLibraryViewer-windows-x64.zip)
+[下載 Comic Library Viewer](https://github.com/tsuyunoha/comic_library_viewer/releases/download/v1.0.0/ComicLibraryViewer-windows-x64.zip)
 
-## Installation
+## 安裝
 
-1. Download and extract the ZIP file.
-2. Open the `ComicLibraryViewer` folder.
-3. Run `ComicLibraryViewer.exe`.
+1. 下載並解壓縮 ZIP 檔案。
+2. 開啟 `ComicLibraryViewer` 資料夾。
+3. 執行 `ComicLibraryViewer.exe`。
 
-No additional installation or dependencies required.
+無需額外安裝其他軟體或相依套件。
 
-## Usage
+## 使用方式
 
-Select a local manga folder to generate your library.
+選擇本機漫畫資料夾，即可建立漫畫庫。
 
-- Initial generation may take over 30 seconds for libraries with more than 500 manga folders.
-- Bookmark the generated library homepage for direct access.
-- Run `ComicLibraryViewer.exe` again only when new manga are added.
+- 如果漫畫資料夾超過 500 個，首次建立可能需要 30 秒以上。
+- 常用資料夾可以加入書籤，下次直接開啟。
+- 只有新增漫畫時，才需要再次執行 `ComicLibraryViewer.exe`。
+- 支援移動、刪除、搜尋漫畫，方便整理。
