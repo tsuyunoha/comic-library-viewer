@@ -2,6 +2,8 @@
 
 [繁體中文](README.md) | [English](README.en.md)
 
+Turns a local comic folder into a searchable, readable library with built-in file management.
+
 ## Demo
 
 ### Demo - Manga Library Browsing
