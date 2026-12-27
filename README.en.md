@@ -1,5 +1,9 @@
 # Comic Library Viewer
 
+> [!IMPORTANT]
+> This is the original Python version. It is no longer updated and is kept as a development record.
+> The comic and video libraries have been merged into a new app. A link will be added here when it is released.
+
 [繁體中文](README.md) | [English](README.en.md)
 
 Turns a local comic folder into a searchable, readable library with built-in file management.

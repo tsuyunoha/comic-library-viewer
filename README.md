@@ -1,5 +1,9 @@
 # Comic Library Viewer
 
+> [!IMPORTANT]
+> 這是最早的 Python 版本，已停止更新，保留作為開發紀錄。
+> 漫畫庫和影片庫已合併成新的程式，正在整理中，完成後會在這裡放上連結。
+
 [繁體中文](README.md) | [English](README.en.md)
 
 把電腦裡的漫畫資料夾變成可搜尋、可閱讀的漫畫庫，並能直接整理檔案。
