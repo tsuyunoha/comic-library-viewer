@@ -12,7 +12,7 @@
 
 ### Demo - 漫畫庫瀏覽
 
-![漫畫庫瀏覽](docs/demo.gif)
+![漫畫庫瀏覽](docs/demo.webp)
 
 ## 系統需求
 

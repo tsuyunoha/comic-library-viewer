@@ -12,7 +12,7 @@ Turns a local comic folder into a searchable, readable library with built-in fil
 
 ### Demo - Manga Library Browsing
 
-![Manga Library Browsing](docs/demo.gif)
+![Manga Library Browsing](docs/demo.webp)
 
 ## Requirements
 
