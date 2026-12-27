@@ -16,7 +16,7 @@
 
 ## 下載
 
-[下載 Comic Library Viewer](https://github.com/tsuyunoha/comic_library_viewer/releases/download/v1.0.0/ComicLibraryViewer-windows-x64.zip)
+[下載 Comic Library Viewer](https://github.com/tsuyunoha/comic-library-viewer/releases/download/v1.0.0/ComicLibraryViewer-windows-x64.zip)
 
 ## 安裝
 

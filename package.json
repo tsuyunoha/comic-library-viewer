@@ -1,5 +1,5 @@
 {
-  "name": "comic_library_viewer",
+  "name": "comic-library-viewer",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -10,16 +10,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tsuyunoha/comic_library_viewer.git"
+    "url": "git+https://github.com/tsuyunoha/comic-library-viewer.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/tsuyunoha/comic_library_viewer/issues"
+    "url": "https://github.com/tsuyunoha/comic-library-viewer/issues"
   },
-  "homepage": "https://github.com/tsuyunoha/comic_library_viewer#readme",
+  "homepage": "https://github.com/tsuyunoha/comic-library-viewer#readme",
   "dependencies": {
     "@tailwindcss/cli": "^4.3.3",
     "tailwindcss": "^4.3.3"
